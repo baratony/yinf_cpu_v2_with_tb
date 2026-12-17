@@ -1,0 +1,1092 @@
+$date
+	Wed Dec 16 20:58:23 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	10ps
+$end
+$scope module top_v3_tb $end
+$var wire 8 ! Out [7:0] $end
+$var parameter 32 " DUR $end
+$var reg 1 # clk $end
+$scope module uut $end
+$var wire 1 # clk $end
+$var wire 8 $ ROM_adress_out [7:0] $end
+$var wire 8 % RAM_out [7:0] $end
+$var wire 4 & Instruction_in [3:0] $end
+$var wire 8 ' Data_in [7:0] $end
+$var wire 8 ( C [7:0] $end
+$var parameter 4 ) AND $end
+$var parameter 4 * Add $end
+$var parameter 3 + Clear $end
+$var parameter 3 , Decode $end
+$var parameter 3 - Excute $end
+$var parameter 3 . Excute2 $end
+$var parameter 3 / Fetch $end
+$var parameter 4 0 Halt $end
+$var parameter 4 1 IfJump $end
+$var parameter 4 2 Jump $end
+$var parameter 4 3 LoadA $end
+$var parameter 4 4 LoadB $end
+$var parameter 4 5 LoadNum $end
+$var parameter 4 6 Nopp $end
+$var parameter 4 7 NotA $end
+$var parameter 4 8 NotB $end
+$var parameter 4 9 OR $end
+$var parameter 4 : Output $end
+$var parameter 4 ; Store $end
+$var parameter 4 < Sub $end
+$var parameter 4 = XOR $end
+$var parameter 32 > bits $end
+$var reg 8 ? A [7:0] $end
+$var reg 1 @ ALU_excute $end
+$var reg 4 A ALU_select [3:0] $end
+$var reg 1 B A_write $end
+$var reg 8 C B [7:0] $end
+$var reg 1 D B_write $end
+$var reg 1 E CPU_enable $end
+$var reg 12 F Command [11:0] $end
+$var reg 8 G Counter_load_pins [7:0] $end
+$var reg 8 H Current_Data [7:0] $end
+$var reg 4 I Current_Instruction [3:0] $end
+$var reg 4 J Monitor [3:0] $end
+$var reg 4 K Monitor_Out [3:0] $end
+$var reg 8 L Out [7:0] $end
+$var reg 8 M RAM_adr [7:0] $end
+$var reg 8 N RAM_data [7:0] $end
+$var reg 1 O RAM_excute $end
+$var reg 1 P c_out $end
+$var reg 3 Q high_level_state [2:0] $end
+$var reg 1 R inc $end
+$var reg 1 S load_signal $end
+$var reg 4 T low_level_state [3:0] $end
+$var reg 1 U r_enable $end
+$var reg 1 V rst $end
+$var reg 1 W w_enable $end
+$scope module ALU $end
+$var wire 8 X A [7:0] $end
+$var wire 1 B A_write $end
+$var wire 8 Y B [7:0] $end
+$var wire 1 D B_write $end
+$var wire 1 P c_out $end
+$var wire 1 # clk $end
+$var wire 1 @ excute $end
+$var wire 4 Z select [3:0] $end
+$var parameter 32 [ bits $end
+$var reg 8 \ A_reg [7:0] $end
+$var reg 8 ] B_reg [7:0] $end
+$var reg 8 ^ C [7:0] $end
+$var reg 8 _ C_reg [7:0] $end
+$var reg 8 ` Select_reg [7:0] $end
+$upscope $end
+$scope module Counter $end
+$var wire 1 # clk $end
+$var wire 1 R inc $end
+$var wire 8 a load_pins [7:0] $end
+$var wire 1 S load_signal $end
+$var wire 1 V rst $end
+$var parameter 32 b bits $end
+$var reg 8 c out [7:0] $end
+$upscope $end
+$scope module RAM $end
+$var wire 8 d adr [7:0] $end
+$var wire 1 # clk $end
+$var wire 8 e data [7:0] $end
+$var wire 1 O excute $end
+$var wire 1 U r_enable $end
+$var wire 1 W w_enable $end
+$var parameter 32 f bits $end
+$var reg 8 g out [7:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b1000 f
+b1000 b
+b1000 [
+b1000 >
+b1100 =
+b1001 <
+b11 ;
+b111 :
+b1110 9
+b1011 8
+b1010 7
+b0 6
+b1111 5
+b10 4
+b1 3
+b100 2
+b101 1
+b110 0
+b0 /
+b11 .
+b10 -
+b1 ,
+b100 +
+b1000 *
+b1101 )
+b10011100010000 "
+$end
+#0
+$dumpvars
+b0 g
+b0 e
+b0 d
+b0 c
+b0 a
+bx `
+bx _
+b0 ^
+bx ]
+bx \
+b0 Z
+b0 Y
+b0 X
+0W
+0V
+0U
+bx T
+0S
+1R
+b0 Q
+0P
+0O
+b0 N
+b0 M
+bx L
+bx K
+b0 J
+bx I
+bx H
+b0 G
+bx F
+1E
+0D
+b0 C
+0B
+b0 A
+0@
+b0 ?
+b0 (
+bx '
+bx &
+b0 %
+b0 $
+0#
+bx !
+$end
+#4200
+b0 '
+b0 &
+b1 $
+b1 c
+b0 `
+0R
+b1 Q
+b0 F
+b1111 K
+1#
+#8400
+0#
+#12600
+b11111111 '
+b1111 &
+b0 Q
+1R
+b111111111111 F
+1#
+#16800
+0#
+#21000
+b10 $
+b10 c
+0R
+b1 Q
+b11111111 H
+b1111 I
+1#
+#25200
+0#
+#29400
+b0 '
+b1010 &
+b10 Q
+1B
+b11111111 ?
+b11111111 X
+b1111 T
+b101000000000 F
+1#
+#33600
+0#
+#37800
+b11111111 \
+b0 Q
+1R
+b0 ?
+b0 X
+0B
+b101 J
+1#
+#42000
+0#
+#46200
+0R
+b1 Q
+b0 H
+b1010 I
+b1010 K
+b11 $
+b11 c
+1#
+#50400
+0#
+#54600
+b1 '
+b11 &
+b10 Q
+1@
+b101 A
+b101 Z
+b1010 T
+b1100000001 F
+1#
+#58800
+0#
+#63000
+b100 Q
+b11111111 _
+b101 `
+1#
+#67200
+0#
+#71400
+b0 _
+b0 Q
+1R
+b0 A
+b0 Z
+0@
+1#
+#75600
+0#
+#79800
+0R
+b1 Q
+b1 H
+b11 I
+b0 `
+b100 $
+b100 c
+1#
+#84000
+0#
+#88200
+b1 &
+b10 Q
+b1 M
+b1 d
+1W
+1P
+b11 T
+b11 J
+b100000001 F
+1#
+#92400
+0#
+#96600
+b11 Q
+b1100 K
+1#
+#100800
+0#
+#105000
+b100 Q
+1O
+1#
+#109200
+0#
+#113400
+b0 Q
+1R
+0W
+b0 M
+b0 d
+0O
+0P
+1#
+#117600
+0#
+#121800
+b101 $
+b101 c
+0R
+b1 Q
+b1 I
+1#
+#126000
+0#
+#130200
+b10 &
+b10 Q
+1O
+1B
+1U
+b1 M
+b1 d
+b1 T
+b1000000001 F
+1#
+#134400
+0#
+#138600
+b0 \
+b11 Q
+1#
+#142800
+0#
+#147000
+b100 Q
+1#
+#151200
+0#
+#155400
+b0 Q
+1R
+0B
+b0 M
+b0 d
+0U
+0O
+1#
+#159600
+0#
+#163800
+0R
+b1 Q
+b10 I
+b110 $
+b110 c
+1#
+#168000
+0#
+#172200
+b10 '
+b101 &
+b10 Q
+1O
+1D
+1U
+b1 M
+b1 d
+b10 T
+b10100000010 F
+1#
+#176400
+0#
+#180600
+b11 Q
+b0 ]
+1#
+#184800
+0#
+#189000
+b100 Q
+1#
+#193200
+0#
+#197400
+b0 Q
+1R
+0D
+b0 M
+b0 d
+0U
+0O
+1#
+#201600
+0#
+#205800
+b111 $
+b111 c
+0R
+b1 Q
+b10 H
+b101 I
+1#
+#210000
+0#
+#214200
+bx '
+bx &
+b10 Q
+1P
+1@
+b1000 A
+b1000 Z
+b101 T
+bx F
+1#
+#218400
+0#
+#222600
+b1000 `
+b11 Q
+1#
+#226800
+0#
+#231000
+b100 Q
+b1 _
+1#
+#235200
+0#
+#239400
+b0 Q
+1R
+0P
+b0 A
+b0 Z
+0@
+1#
+#243600
+0#
+#247800
+0R
+b1 Q
+bx H
+bx I
+b0 `
+b1000 $
+b1000 c
+1#
+#252000
+0#
+#256200
+b0 Q
+1R
+1#
+#260400
+0#
+#264600
+0R
+b1 Q
+b1001 $
+b1001 c
+1#
+#268800
+0#
+#273000
+b0 Q
+1R
+1#
+#277200
+0#
+#281400
+0R
+b1 Q
+b1010 $
+b1010 c
+1#
+#285600
+0#
+#289800
+b0 Q
+1R
+1#
+#294000
+0#
+#298200
+0R
+b1 Q
+b1011 $
+b1011 c
+1#
+#302400
+0#
+#306600
+b0 Q
+1R
+1#
+#310800
+0#
+#315000
+0R
+b1 Q
+b1100 $
+b1100 c
+1#
+#319200
+0#
+#323400
+b0 Q
+1R
+1#
+#327600
+0#
+#331800
+0R
+b1 Q
+b1101 $
+b1101 c
+1#
+#336000
+0#
+#340200
+b0 Q
+1R
+1#
+#344400
+0#
+#348600
+0R
+b1 Q
+b1110 $
+b1110 c
+1#
+#352800
+0#
+#357000
+b0 Q
+1R
+1#
+#361200
+0#
+#365400
+0R
+b1 Q
+b1111 $
+b1111 c
+1#
+#369600
+0#
+#373800
+b0 Q
+1R
+1#
+#378000
+0#
+#382200
+0R
+b1 Q
+b10000 $
+b10000 c
+1#
+#386400
+0#
+#390600
+b0 Q
+1R
+1#
+#394800
+0#
+#399000
+0R
+b1 Q
+b10001 $
+b10001 c
+1#
+#403200
+0#
+#407400
+b0 Q
+1R
+1#
+#411600
+0#
+#415800
+0R
+b1 Q
+b10010 $
+b10010 c
+1#
+#420000
+0#
+#424200
+b0 Q
+1R
+1#
+#428400
+0#
+#432600
+0R
+b1 Q
+b10011 $
+b10011 c
+1#
+#436800
+0#
+#441000
+b0 Q
+1R
+1#
+#445200
+0#
+#449400
+0R
+b1 Q
+b10100 $
+b10100 c
+1#
+#453600
+0#
+#457800
+b0 Q
+1R
+1#
+#462000
+0#
+#466200
+0R
+b1 Q
+b10101 $
+b10101 c
+1#
+#470400
+0#
+#474600
+b0 Q
+1R
+1#
+#478800
+0#
+#483000
+0R
+b1 Q
+b10110 $
+b10110 c
+1#
+#487200
+0#
+#491400
+b0 Q
+1R
+1#
+#495600
+0#
+#499800
+0R
+b1 Q
+b10111 $
+b10111 c
+1#
+#504000
+0#
+#508200
+b0 Q
+1R
+1#
+#512400
+0#
+#516600
+0R
+b1 Q
+b11000 $
+b11000 c
+1#
+#520800
+0#
+#525000
+b0 Q
+1R
+1#
+#529200
+0#
+#533400
+0R
+b1 Q
+b11001 $
+b11001 c
+1#
+#537600
+0#
+#541800
+b0 Q
+1R
+1#
+#546000
+0#
+#550200
+0R
+b1 Q
+b11010 $
+b11010 c
+1#
+#554400
+0#
+#558600
+b0 Q
+1R
+1#
+#562800
+0#
+#567000
+0R
+b1 Q
+b11011 $
+b11011 c
+1#
+#571200
+0#
+#575400
+b0 Q
+1R
+1#
+#579600
+0#
+#583800
+0R
+b1 Q
+b11100 $
+b11100 c
+1#
+#588000
+0#
+#592200
+b0 Q
+1R
+1#
+#596400
+0#
+#600600
+0R
+b1 Q
+b11101 $
+b11101 c
+1#
+#604800
+0#
+#609000
+b0 Q
+1R
+1#
+#613200
+0#
+#617400
+0R
+b1 Q
+b11110 $
+b11110 c
+1#
+#621600
+0#
+#625800
+b0 Q
+1R
+1#
+#630000
+0#
+#634200
+0R
+b1 Q
+b11111 $
+b11111 c
+1#
+#638400
+0#
+#642600
+b0 Q
+1R
+1#
+#646800
+0#
+#651000
+0R
+b1 Q
+b100000 $
+b100000 c
+1#
+#655200
+0#
+#659400
+b0 Q
+1R
+1#
+#663600
+0#
+#667800
+0R
+b1 Q
+b100001 $
+b100001 c
+1#
+#672000
+0#
+#676200
+b0 Q
+1R
+1#
+#680400
+0#
+#684600
+0R
+b1 Q
+b100010 $
+b100010 c
+1#
+#688800
+0#
+#693000
+b0 Q
+1R
+1#
+#697200
+0#
+#701400
+0R
+b1 Q
+b100011 $
+b100011 c
+1#
+#705600
+0#
+#709800
+b0 Q
+1R
+1#
+#714000
+0#
+#718200
+0R
+b1 Q
+b100100 $
+b100100 c
+1#
+#722400
+0#
+#726600
+b0 Q
+1R
+1#
+#730800
+0#
+#735000
+0R
+b1 Q
+b100101 $
+b100101 c
+1#
+#739200
+0#
+#743400
+b0 Q
+1R
+1#
+#747600
+0#
+#751800
+0R
+b1 Q
+b100110 $
+b100110 c
+1#
+#756000
+0#
+#760200
+b0 Q
+1R
+1#
+#764400
+0#
+#768600
+0R
+b1 Q
+b100111 $
+b100111 c
+1#
+#772800
+0#
+#777000
+b0 Q
+1R
+1#
+#781200
+0#
+#785400
+0R
+b1 Q
+b101000 $
+b101000 c
+1#
+#789600
+0#
+#793800
+b0 Q
+1R
+1#
+#798000
+0#
+#802200
+0R
+b1 Q
+b101001 $
+b101001 c
+1#
+#806400
+0#
+#810600
+b0 Q
+1R
+1#
+#814800
+0#
+#819000
+0R
+b1 Q
+b101010 $
+b101010 c
+1#
+#823200
+0#
+#827400
+b0 Q
+1R
+1#
+#831600
+0#
+#835800
+0R
+b1 Q
+b101011 $
+b101011 c
+1#
+#840000
+0#
+#844200
+b0 Q
+1R
+1#
+#848400
+0#
+#852600
+0R
+b1 Q
+b101100 $
+b101100 c
+1#
+#856800
+0#
+#861000
+b0 Q
+1R
+1#
+#865200
+0#
+#869400
+0R
+b1 Q
+b101101 $
+b101101 c
+1#
+#873600
+0#
+#877800
+b0 Q
+1R
+1#
+#882000
+0#
+#886200
+0R
+b1 Q
+b101110 $
+b101110 c
+1#
+#890400
+0#
+#894600
+b0 Q
+1R
+1#
+#898800
+0#
+#903000
+0R
+b1 Q
+b101111 $
+b101111 c
+1#
+#907200
+0#
+#911400
+b0 Q
+1R
+1#
+#915600
+0#
+#919800
+0R
+b1 Q
+b110000 $
+b110000 c
+1#
+#924000
+0#
+#928200
+b0 Q
+1R
+1#
+#932400
+0#
+#936600
+0R
+b1 Q
+b110001 $
+b110001 c
+1#
+#940800
+0#
+#945000
+b0 Q
+1R
+1#
+#949200
+0#
+#953400
+0R
+b1 Q
+b110010 $
+b110010 c
+1#
+#957600
+0#
+#961800
+b0 Q
+1R
+1#
+#966000
+0#
+#970200
+0R
+b1 Q
+b110011 $
+b110011 c
+1#
+#974400
+0#
+#978600
+b0 Q
+1R
+1#
+#982800
+0#
+#987000
+0R
+b1 Q
+b110100 $
+b110100 c
+1#
+#991200
+0#
+#995400
+b0 Q
+1R
+1#
+#999600
+0#
+#1000000

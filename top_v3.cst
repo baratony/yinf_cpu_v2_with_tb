@@ -1,0 +1,15 @@
+IO_LOC "clk" 73;
+
+IO_LOC "Monitor_Out[0]" 17;
+IO_LOC "Monitor_Out[1]" 18;
+IO_LOC "Monitor_Out[2]" 19;
+IO_LOC "Monitor_Out[3]" 20;
+
+IO_LOC "Out[0]" 42;
+IO_LOC "Out[1]" 41;
+IO_LOC "Out[2]" 56;
+IO_LOC "Out[3]" 54;
+IO_LOC "Out[4]" 51;
+IO_LOC "Out[5]" 48;
+IO_LOC "Out[6]" 55;
+IO_LOC "Out[7]" 49;

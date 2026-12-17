@@ -1,0 +1,12 @@
+[*] GTKWave display configuration for 'apio sim top_v3_tb.v'
+[*] THIS FILE WAS GENERATED AUTOMATICALLY BY APIO.
+[*] DO NOT EDIT IT MANUALLY!
+[*] To customize this file, run 'apio sim top_v3_tb.v'
+[*] and save the file from GTKWave.
+
+[*] GTKWave Analyzer v3.4.0 (w)1999-2022 BSI
+
+[*]
+top_v3_tb.clk
+top_v3_tb.DUR
+top_v3_tb.Out[7:0]
